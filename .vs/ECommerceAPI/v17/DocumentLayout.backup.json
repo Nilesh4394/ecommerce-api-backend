@@ -1,0 +1,300 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|d:\\nilesh patil\\c# practice\\ecommerceapi\\ecommerceapi\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|solutionrelative:ecommerceapi\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|d:\\nilesh patil\\c# practice\\ecommerceapi\\ecommerceapi\\.gitignore||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|solutionrelative:ecommerceapi\\.gitignore||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|d:\\nilesh patil\\c# practice\\ecommerceapi\\ecommerceapi\\dtos\\productuploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|solutionrelative:ecommerceapi\\dtos\\productuploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|d:\\nilesh patil\\c# practice\\ecommerceapi\\ecommerceapi\\dtos\\createorderrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|solutionrelative:ecommerceapi\\dtos\\createorderrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|d:\\nilesh patil\\c# practice\\ecommerceapi\\ecommerceapi\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|solutionrelative:ecommerceapi\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|d:\\nilesh patil\\c# practice\\ecommerceapi\\ecommerceapi\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|solutionrelative:ecommerceapi\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|d:\\nilesh patil\\c# practice\\ecommerceapi\\ecommerceapi\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|solutionrelative:ecommerceapi\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|d:\\nilesh patil\\c# practice\\ecommerceapi\\ecommerceapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|solutionrelative:ecommerceapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|d:\\nilesh patil\\c# practice\\ecommerceapi\\ecommerceapi\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|solutionrelative:ecommerceapi\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|d:\\nilesh patil\\c# practice\\ecommerceapi\\ecommerceapi\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|solutionrelative:ecommerceapi\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|d:\\nilesh patil\\c# practice\\ecommerceapi\\ecommerceapi\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|solutionrelative:ecommerceapi\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|d:\\nilesh patil\\c# practice\\ecommerceapi\\ecommerceapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|solutionrelative:ecommerceapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|d:\\nilesh patil\\c# practice\\ecommerceapi\\ecommerceapi\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|solutionrelative:ecommerceapi\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|d:\\nilesh patil\\c# practice\\ecommerceapi\\ecommerceapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|solutionrelative:ecommerceapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|d:\\nilesh patil\\c# practice\\ecommerceapi\\ecommerceapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|solutionrelative:ecommerceapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|d:\\nilesh patil\\c# practice\\ecommerceapi\\ecommerceapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|solutionrelative:ecommerceapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|d:\\nilesh patil\\c# practice\\ecommerceapi\\ecommerceapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F37B1A4F-211A-439B-8F67-89D59FCC8F1E}|ECommerceAPI\\ECommerceAPI.csproj|solutionrelative:ecommerceapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\.gitignore",
+              "RelativeDocumentMoniker": "ECommerceAPI\\.gitignore",
+              "ToolTip": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\.gitignore",
+              "RelativeToolTip": "ECommerceAPI\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-28T17:04:10.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": ".gitignore",
+              "DocumentMoniker": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\.gitignore",
+              "RelativeDocumentMoniker": "ECommerceAPI\\.gitignore",
+              "ToolTip": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\.gitignore",
+              "RelativeToolTip": "ECommerceAPI\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-28T17:03:05.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductUploadDto.cs",
+              "DocumentMoniker": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\DTOs\\ProductUploadDto.cs",
+              "RelativeDocumentMoniker": "ECommerceAPI\\DTOs\\ProductUploadDto.cs",
+              "ToolTip": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\DTOs\\ProductUploadDto.cs",
+              "RelativeToolTip": "ECommerceAPI\\DTOs\\ProductUploadDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T18:24:45.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\Models\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "ECommerceAPI\\Models\\LoginRequest.cs",
+              "ToolTip": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\Models\\LoginRequest.cs",
+              "RelativeToolTip": "ECommerceAPI\\Models\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T19:39:30.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "ECommerceAPI\\Repositories\\ProductRepository.cs",
+              "ToolTip": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "ECommerceAPI\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T17:43:59.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "ECommerceAPI\\Services\\ProductService.cs",
+              "ToolTip": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\Services\\ProductService.cs",
+              "RelativeToolTip": "ECommerceAPI\\Services\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T17:43:12.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateOrderRequest.cs",
+              "DocumentMoniker": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\DTOs\\CreateOrderRequest.cs",
+              "RelativeDocumentMoniker": "ECommerceAPI\\DTOs\\CreateOrderRequest.cs",
+              "ToolTip": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\DTOs\\CreateOrderRequest.cs",
+              "RelativeToolTip": "ECommerceAPI\\DTOs\\CreateOrderRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T13:49:39.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "ECommerceAPI\\Controllers\\OrderController.cs",
+              "ToolTip": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "ECommerceAPI\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwDsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T13:40:17.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "ECommerceAPI\\Models\\OrderItem.cs",
+              "ToolTip": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\Models\\OrderItem.cs",
+              "RelativeToolTip": "ECommerceAPI\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T13:29:37.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "ECommerceAPI\\Models\\Order.cs",
+              "ToolTip": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\Models\\Order.cs",
+              "RelativeToolTip": "ECommerceAPI\\Models\\Order.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAswA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T13:28:51.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ECommerceAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ECommerceAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAQwEEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T12:51:11.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\Models\\User.cs",
+              "RelativeDocumentMoniker": "ECommerceAPI\\Models\\User.cs",
+              "ToolTip": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\Models\\User.cs",
+              "RelativeToolTip": "ECommerceAPI\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T12:42:49.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ECommerceAPI\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ECommerceAPI\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T12:20:26.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "ECommerceAPI\\appsettings.json",
+              "ToolTip": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\appsettings.json",
+              "RelativeToolTip": "ECommerceAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-24T12:18:54.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\Program.cs",
+              "RelativeDocumentMoniker": "ECommerceAPI\\Program.cs",
+              "ToolTip": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\Program.cs",
+              "RelativeToolTip": "ECommerceAPI\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAD0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T12:18:23.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ECommerceAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ECommerceAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T12:15:45.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ECommerceAPI\\Models\\Product.cs",
+              "ToolTip": "D:\\NILESH PATIL\\C# PRACTICE\\ECommerceAPI\\ECommerceAPI\\Models\\Product.cs",
+              "RelativeToolTip": "ECommerceAPI\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T12:13:44.141Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
